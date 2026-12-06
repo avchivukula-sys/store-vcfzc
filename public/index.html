@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NVIDIA Blackwell &amp; Enterprise GPU Store | Vintage Consultants FZC LLC</title>
+  <meta name="description" content="Worldwide B2B and direct procurement for NVIDIA GeForce RTX 5090, RTX 5080, RTX PRO 6000 Blackwell 96GB, L40S, and H200 NVL GPUs dispatched from UAE via DHL, FedEx, Aramex, and Emirates Post.">
+  <meta name="theme-color" content="#070A11">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="NVIDIA Blackwell &amp; Enterprise GPU Store | Vintage Consultants FZC LLC">
+  <meta property="og:description" content="Direct UAE-to-worldwide NVIDIA GPU hardware supply with GeoIP multi-currency pricing, 4-carrier insured shipping, Ziina online checkout, and dual UAE USD SWIFT banking.">
+  <meta property="og:image" content="/assets/og-store.png">
+  <link rel="stylesheet" href="/styles.css">
+  <script src="/app.js" defer></script>
+</head>
+<body>
+  <div class="top-bar">
+    <div class="container top-bar-inner">
+      <div class="geo-pill" id="geo-status">Detecting Edge GeoIP &amp; Live FX...</div>
+      <div class="top-controls">
+        <label for="country-select">Ship To:</label>
+        <select id="country-select" class="top-select" aria-label="Destination Country"></select>
+        <label for="currency-select">Display Currency:</label>
+        <select id="currency-select" class="top-select" aria-label="Display Currency"></select>
+      </div>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="/" class="brand">
+        <span class="brand-mark" aria-hidden="true">V<span>C</span></span>
+        <span>
+          <span class="brand-name">VINTAGE CONSULTANTS GPU HUB</span>
+          <span class="brand-sub">VINTAGE CONSULTANTS FZC LLC &bull; AJMAN, UAE</span>
+        </span>
+      </a>
+
+      <nav class="header-nav" aria-label="Store Navigation">
+        <a href="#catalog">GPU Catalog</a>
+        <a href="#shipping-banking">Shipping &amp; SWIFT</a>
+        <a href="/export-compliance.html">Export Compliance</a>
+        <a href="https://vcfzc.com" target="_blank" rel="noopener noreferrer">Corporate Site &nearr;</a>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" id="open-cart-btn" class="btn cart-btn">
+          Cart &amp; Checkout <span class="cart-count" id="cart-count">0</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <span class="eyebrow">UAE Direct Export Hub &bull; Official B2B Allocation</span>
+          <h1>In-Demand NVIDIA Blackwell &amp; AI GPUs Shipped Worldwide</h1>
+          <p class="lead">
+            Factory-sealed NVIDIA GeForce RTX 50 Series, RTX PRO Blackwell Workstation (up to 96GB ECC), L40S, and H200 NVL accelerators dispatched from Ajman &amp; Dubai, UAE via insured DHL Express, FedEx, Aramex, and Emirates Post (EMX).
+          </p>
+          <div style="display:flex;gap:0.75rem;flex-wrap:wrap;">
+            <a href="#catalog" class="btn btn-brass">Browse All 12 Models &darr;</a>
+            <a href="#shipping-banking" class="btn btn-outline">USD SWIFT &amp; Ziina Checkout</a>
+          </div>
+          <div class="hero-badges">
+            <span class="badge-chip"><strong>GeoIP Pricing:</strong> 13 Currencies Auto-Detected</span>
+            <span class="badge-chip"><strong>4 Insured Carriers:</strong> DHL &bull; FedEx &bull; Aramex &bull; EMX</span>
+            <span class="badge-chip"><strong>Dual USD Banks:</strong> Mashreq Dubai &bull; Wio Abu Dhabi</span>
+          </div>
+        </div>
+
+        <aside class="trust-panel">
+          <h2>Verified UAE Exporter</h2>
+          <div class="trust-row"><span>Legal Entity</span><span>VINTAGE CONSULTANTS FZC LLC</span></div>
+          <div class="trust-row"><span>Free Zone Authority</span><span>Ajman NuVentures Centre Free Zone</span></div>
+          <div class="trust-row"><span>Trade License</span><span class="mono"><a href="https://eportal.ancfz.ae/verification?t=NTAwTk0wMDZ6eHdSOTR1fHxUcmFkZUxpY2Vuc2U.7UWX1x-V668XQKffTFXC7j" target="_blank" rel="noopener noreferrer">#2621621834888 &nearr;</a></span></div>
+          <div class="trust-row"><span>Gateway Status</span><span id="ziina-mode-pill">Checking Gateway...</span></div>
+          <div class="trust-row"><span>Card Cap (Ziina)</span><span class="mono">Up to AED 90,000 (~$24.5k)</span></div>
+          <div class="trust-row"><span>Wire Settlement</span><span class="mono">Mashreq / Wio (USD SWIFT)</span></div>
+        </aside>
+      </div>
+    </section>
+
+    <section id="catalog" class="catalog-section">
+      <div class="container">
+        <div class="toolbar">
+          <div class="filter-tabs" role="tablist" aria-label="GPU Categories">
+            <button type="button" class="tab-btn active" data-cat="all">All Models (12)</button>
+            <button type="button" class="tab-btn" data-cat="geforce">GeForce RTX 50 Series</button>
+            <button type="button" class="tab-btn" data-cat="workstation">RTX PRO Blackwell</button>
+            <button type="button" class="tab-btn" data-cat="datacenter">Data Center &amp; AI</button>
+          </div>
+          <div class="search-sort">
+            <input type="search" id="search-input" class="input-dark" placeholder="Search RTX 5090, 96GB, H200..." aria-label="Search GPUs">
+            <select id="sort-select" class="input-dark" aria-label="Sort GPUs">
+              <option value="demand">Sort: Featured Demand</option>
+              <option value="price_asc">Price: Low to High</option>
+              <option value="price_desc">Price: High to Low</option>
+            </select>
+          </div>
+        </div>
+
+        <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:1rem;font-size:0.82rem;color:var(--text-dim);flex-wrap:wrap;gap:0.5rem;">
+          <span id="catalog-count">Loading catalog...</span>
+          <span>Pricing updates automatically from UAE B2B distributor feeds + live FX.</span>
+        </div>
+
+        <div id="product-grid" class="product-grid"></div>
+      </div>
+    </section>
+
+    <section id="shipping-banking" class="info-section">
+      <div class="container">
+        <span class="eyebrow">Global Fulfillment &amp; Settlement</span>
+        <h2 style="margin:0 0 1.5rem;font-size:1.7rem;">Built for High-Value Cross-Border GPU Logistics</h2>
+
+        <div class="grid-3">
+          <article class="info-card">
+            <h3>4-Carrier UAE Worldwide Shipping</h3>
+            <p>Every order calculates real-time volumetric weight (L&times;W&times;H / 5000), zone tariffs, and mandatory 1.2% hardware transit insurance from Ajman / Dubai, UAE:</p>
+            <ul>
+              <li><strong>DHL Express Worldwide</strong> (2–4 days global air)</li>
+              <li><strong>FedEx International Priority</strong> (2–4 days enterprise)</li>
+              <li><strong>Aramex Priority Parcel</strong> (UAE &amp; GCC value)</li>
+              <li><strong>Emirates Post (EMX)</strong> (Official UAE postal express)</li>
+            </ul>
+          </article>
+
+          <article class="info-card">
+            <h3>Instant Ziina Online Checkout</h3>
+            <p>Pay securely in your IP-detected currency via <strong>Ziina Hosted Checkout</strong> supporting Visa, Mastercard, Apple Pay, and Google Pay:</p>
+            <ul>
+              <li>Supports 10 native currencies: AED, USD, EUR, GBP, SAR, QAR, KWD, BHD, OMR, INR (USD fallback elsewhere)</li>
+              <li>Instant order confirmation up to <strong>AED 90,000</strong> per transaction</li>
+              <li>Webhook-verified HMAC SHA-256 settlement</li>
+            </ul>
+          </article>
+
+          <article class="info-card">
+            <h3>Dual UAE Corporate SWIFT / TT (USD)</h3>
+            <p>Choose your preferred UAE corporate bank directly at checkout to generate a printable <strong>Official USD Proforma Invoice</strong>:</p>
+            <ul>
+              <li><strong>Mashreq Bank PSC (Dubai):</strong> SWIFT <span class="mono">BOMLAEADXXX</span> &bull; IBAN <span class="mono">AE590330000019102342856</span></li>
+              <li><strong>Wio Bank PJSC (Abu Dhabi):</strong> SWIFT <span class="mono">WIOBAEADXXX</span> &bull; IBAN <span class="mono">AE480860000009634465618</span></li>
+              <li>Mandatory for enterprise orders above AED 90,000 or bulk B2B allocations</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-title">VINTAGE CONSULTANTS FZC LLC</div>
+          <p>Amber Gem Tower, CWS-2V-226795, 26th Floor, Sheikh Khalifa Street, Ajman NuVentures Centre Free Zone, Ajman, United Arab Emirates.</p>
+          <p>Trade License #<span class="mono">2621621834888</span> &bull; <a href="mailto:info@vcfzc.com">info@vcfzc.com</a></p>
+        </div>
+        <div>
+          <div class="footer-title">Compliance &amp; Legal</div>
+          <ul class="footer-links">
+            <li><a href="/export-compliance.html">Export Control &amp; End-Use Policy</a></li>
+            <li><a href="/terms.html">B2B Terms of Sale &amp; Refunds</a></li>
+            <li><a href="/privacy.html">Privacy &amp; GeoIP Policy</a></li>
+          </ul>
+        </div>
+        <div>
+          <div class="footer-title">Operations &amp; Admin</div>
+          <ul class="footer-links">
+            <li><a href="#" id="open-admin-btn">B2B Supplier CSV Price Sync</a></li>
+            <li><a href="https://eportal.ancfz.ae/verification?t=NTAwTk0wMDZ6eHdSOTR1fHxUcmFkZUxpY2Vuc2U.7UWX1x-V668XQKffTFXC7j" target="_blank" rel="noopener noreferrer">Verify ANCFZ Trade License &nearr;</a></li>
+            <li><a href="https://vcfzc.com" target="_blank" rel="noopener noreferrer">vcfzc.com Corporate Portal &nearr;</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2026 Vintage Consultants FZC LLC. All NVIDIA product names are trademarks of NVIDIA Corporation.</span>
+        <span>Dispatched from UAE under DAP Incoterms.</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- CART & CHECKOUT DRAWER -->
+  <div id="cart-backdrop" class="drawer-backdrop hidden" role="dialog" aria-modal="true" aria-label="Cart and Checkout">
+    <div class="drawer">
+      <div class="drawer-head">
+        <h2>Procurement Cart &amp; Checkout</h2>
+        <button type="button" id="close-cart-btn" class="icon-close" aria-label="Close Cart">&times;</button>
+      </div>
+      <div class="drawer-body">
+        <div id="cart-items-list"></div>
+
+        <form id="checkout-form" novalidate>
+          <div class="checkout-block">
+            <h3>1. Buyer &amp; Shipping Destination</h3>
+            <div class="form-row">
+              <div class="field">
+                <label for="buyer-name">Full Name *</label>
+                <input type="text" id="buyer-name" required placeholder="Authorized buyer name">
+              </div>
+              <div class="field">
+                <label for="buyer-company">Company Name (Optional)</label>
+                <input type="text" id="buyer-company" placeholder="B2B Organization">
+              </div>
+            </div>
+            <div class="form-row">
+              <div class="field">
+                <label for="buyer-email">Email Address *</label>
+                <input type="email" id="buyer-email" required placeholder="procurement@company.com">
+              </div>
+              <div class="field">
+                <label for="buyer-phone">Phone / WhatsApp *</label>
+                <input type="tel" id="buyer-phone" required placeholder="+971 / International">
+              </div>
+            </div>
+            <div class="field">
+              <label for="ship-address">Street Address *</label>
+              <input type="text" id="ship-address" required placeholder="Building, Floor, Street">
+            </div>
+            <div class="form-row">
+              <div class="field">
+                <label for="ship-city">City *</label>
+                <input type="text" id="ship-city" required placeholder="Dubai / London / Austin">
+              </div>
+              <div class="field">
+                <label for="ship-postal">Postal / ZIP Code</label>
+                <input type="text" id="ship-postal" placeholder="Optional for UAE">
+              </div>
+            </div>
+            <div class="field">
+              <label for="ship-country">Destination Country *</label>
+              <select id="ship-country" required></select>
+            </div>
+          </div>
+
+          <div class="checkout-block">
+            <h3>2. Insured Carrier (UAE &rarr; Worldwide)</h3>
+            <div id="carrier-list" class="carrier-list"></div>
+          </div>
+
+          <div class="checkout-block">
+            <h3>3. Payment Method</h3>
+            <div class="pay-tabs">
+              <button type="button" id="tab-ziina" class="pay-tab active">Ziina Card / Apple Pay</button>
+              <button type="button" id="tab-swift" class="pay-tab">SWIFT / TT Wire (USD)</button>
+            </div>
+            <div id="ziina-cap-notice" class="alert alert-warn hidden"></div>
+
+            <div id="panel-ziina">
+              <p style="font-size:0.82rem;color:var(--text-muted);margin:0;">
+                Redirects securely to <strong>Ziina Hosted Checkout</strong> (Visa, Mastercard, Apple Pay, Google Pay). Single-transaction card limit: AED 90,000 (~USD 24,500).
+              </p>
+            </div>
+
+            <div id="panel-swift" class="hidden">
+              <div class="field" style="margin-bottom:0.5rem;">
+                <label for="swift-bank-select">Select UAE Receiving Bank (USD Settlement) *</label>
+                <select id="swift-bank-select"></select>
+              </div>
+              <div id="swift-bank-preview" class="bank-preview"></div>
+            </div>
+
+            <div id="checkout-summary" class="summary-box"></div>
+
+            <label class="checkbox-row">
+              <input type="checkbox" id="export-decl" required>
+              <span>
+                <strong>Export Control &amp; End-Use Declaration:</strong> I confirm these NVIDIA GPUs are for lawful commercial/civil use and will not be diverted or re-exported to embargoed jurisdictions or restricted end-users under UAE and US BIS export regulations. (Logged with IP &amp; timestamp.)
+              </span>
+            </label>
+
+            <button type="submit" id="checkout-submit-btn" class="btn btn-brass btn-block">Proceed to Checkout</button>
+            <div id="checkout-status" class="alert hidden" role="status" aria-live="polite"></div>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <!-- PROFORMA INVOICE MODAL -->
+  <div id="proforma-modal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-label="Official USD Proforma Invoice">
+    <div class="modal">
+      <div class="drawer-head">
+        <h2>Official USD Proforma Invoice Generated</h2>
+        <div style="display:flex;gap:0.5rem;">
+          <button type="button" id="print-proforma-btn" class="btn btn-brass btn-sm">Print / Save PDF</button>
+          <button type="button" id="close-proforma-btn" class="icon-close">&times;</button>
+        </div>
+      </div>
+      <div class="modal-body">
+        <div id="proforma-print-area" class="invoice-paper"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- B2B SUPPLIER CSV MARGIN SYNC MODAL -->
+  <div id="admin-modal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-label="B2B Supplier CSV Price Sync">
+    <div class="modal">
+      <div class="drawer-head">
+        <h2>B2B Supplier CSV Price &amp; Stock Sync</h2>
+        <button type="button" id="close-admin-btn" class="icon-close">&times;</button>
+      </div>
+      <div class="modal-body">
+        <p style="font-size:0.86rem;color:var(--text-muted);margin-top:0;">
+          Paste your latest official distributor wholesale CSV (<code>sku,supplier_cost_usd,margin_pct,stock_qty,stock_status</code>) to recalculate and update live store prices in Cloudflare D1 automatically.
+        </p>
+        <form id="admin-csv-form">
+          <div class="field">
+            <label for="admin-token-input">Cloudflare Worker ADMIN_TOKEN</label>
+            <input type="password" id="admin-token-input" placeholder="Paste your ADMIN_TOKEN secret" required>
+          </div>
+          <div class="field">
+            <label for="admin-csv-text">Distributor CSV Data</label>
+            <textarea id="admin-csv-text" rows="7" class="mono" placeholder="sku,supplier_cost_usd,margin_pct,stock_qty,stock_status&#10;VC-RTX5090-32G,5795,12,8,In Stock — UAE Hub&#10;VC-PRO6000-WS-96G,17570,10,4,In Stock — B2B Allocation"></textarea>
+          </div>
+          <button type="submit" class="btn btn-brass">Sync Supplier Prices to Live Store</button>
+          <div id="admin-status" class="alert hidden"></div>
+        </form>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
