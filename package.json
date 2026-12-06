@@ -1,0 +1,14 @@
+{
+  "name": "store-vcfzc",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Vintage Consultants FZC LLC (store.vcfzc.com) \u2014 Worldwide NVIDIA GPU E-Commerce Platform",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "db:migrate": "wrangler d1 execute store-vcfzc-db --remote --file=./schema.sql"
+  },
+  "devDependencies": {
+    "wrangler": "^4.0.0"
+  }
+}

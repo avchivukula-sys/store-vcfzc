@@ -1,0 +1,13 @@
+sku,supplier_cost_usd,margin_pct,stock_qty,stock_status
+VC-RTX5090-32G,5795,12,6,In Stock — UAE Hub
+VC-RTX5080-16G,2035,12,14,In Stock — UAE Hub
+VC-RTX5070TI-16G,1650,12.1,18,In Stock — UAE Hub
+VC-RTX5070-12G,875,12,24,In Stock — UAE Hub
+VC-RTX5060TI-16G,705,12,30,In Stock — UAE Hub
+VC-PRO6000-WS-96G,17570,10,4,In Stock — B2B Allocation
+VC-PRO6000-SE-96G,18135,10,4,In Stock — B2B Allocation
+VC-PRO5000-48G,8455,10,8,In Stock — UAE Hub
+VC-PRO4500-32G,4910,11,10,In Stock — UAE Hub
+VC-PRO4000-24G,3115,12,15,In Stock — UAE Hub
+VC-L40S-48G,11780,10,7,In Stock — B2B Allocation
+VC-H200NVL-141G,29990,8,3,Allocated — 5-7 Day Dispatch
